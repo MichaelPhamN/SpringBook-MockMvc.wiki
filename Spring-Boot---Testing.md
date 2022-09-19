@@ -1,5 +1,19 @@
 # Spring Boot - Testing
 
+## 1. Software Testing
+### i. Types of Testing
+> There are two types of testing technique
+> - Manual Testing: Manual testing includes testing software manually without using any automated tool or script. In this type, the tester takes over the role of an end-user and tests the software to identify any unexpected behavior or bug. It can be unit testing, integration testing, system testing, and user acceptance testing.
+> - Automation Testing: Automation testing, which is also known as Test Automation, is when the tester writes scripts and uses other software to test the product. This process involves the automation of a manual process. Apart from regression testing, automation testing is also used to test the application from load, performance, and stress points of view. It increases test coverage, improves accuracy, and saves time and money in comparison to manual testing.
+### ii. Methods of Testing
+> There are many different methods that can be used for software testing, but we mainly describe
+> - Black-box Testing:  The technique of testing without having any knowledge of the interior workings of the application is called black-box testing. The tester is oblivious to the system architecture and does not have access to the source code. Typically, while performing a black-box test, a tester will interact with the system's user interface by providing inputs and examining outputs without knowing how and where the inputs are worked upon.
+### iii. Levels of Testing
+
+## 2. JUnit
+### i. JUnit lifecycle
+### ii. Methods of Testing
+### iii. Levels of Testing
 
 # Table of contents
 1. [Software Testing](#1-software-testing)
@@ -26,16 +40,3 @@
     10. [@Mock vs @InjectMocks](#x-mockito-annotation-vs-mockito-injectmocks)
     11. [@MockBean](#xi-mockbean-annotation)
     12. [@Captor](#xii-captor-annotation)
-
-
-## 1. Software Testing
-### i. Types of Testing
-> There are two types of testing technique
-> - Manual Testing: Manual testing includes testing software manually without using any automated tool or script. In this type, the tester takes over the role of an end-user and tests the software to identify any unexpected behavior or bug. It can be unit testing, integration testing, system testing, and user acceptance testing.
-### ii. Methods of Testing
-### iii. Levels of Testing
-
-## 2. JUnit
-### i. JUnit lifecycle
-### ii. Methods of Testing
-### iii. Levels of Testing
