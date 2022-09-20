@@ -12,9 +12,19 @@
 
 ## 2. JUnit
 ### i. JUnit lifecycle
-### ii. Methods of Testing
-### iii. Levels of Testing
+### ii. Dependency
+```xml
+<dependency>
+  <groupId>junit</groupId>
+  <artifactId>junit</artifactId>
+  <version>4.13.2</version>
+</dependency>
+```
+### iii. Common JUnit Annotations
 
+### iv. Common Assertions
+### v. Parameterized Test
+### vi. Test non-public fields, non-public methods, and inject dependency
 # Table of contents
 1. [Software Testing](#1-software-testing)
     1. [Types of Testing](#i-types-of-testing)
@@ -26,7 +36,7 @@
     3. [Common JUnit Annotations](#iii-common-junit-annotation)
     4. [Common Assertions](#iv-common-assertion)
     5. [Parameterized Test](#v-parameterized-test)
-    6. [Test non-public fields, non-public methods, and inject depedency](#vi-reflectiontestutil)
+    6. [Test non-public fields, non-public methods, and inject dependency](#vi-reflectiontestutil)
 3. [Mockito](#3-mockito)
     1. [Dependency](#i-dependency)
     2. [Enable Mockito](#ii-enable-mockito)
