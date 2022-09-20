@@ -27,8 +27,53 @@
 > - The annotated method executes before all the test methods in a test class are executed.
 > - This annotation can be used when you wish to set up resources or test data at the class level.
 > - As this method is annotated with @BeforeClass/@BeforeAll is executed only once for a test class and the copy of the method gets shared across the class, and the method must be stated static.
+- @Before (JUnit 4) @BeforeEach (JUnit 5)
+> - The annotated method executes before the execution of each test method in the test class.
+> - This annotation can be used when you wish to have the resources or test data set up just before the initiation of each test.
+- @After (JUnit 4) @AfterEach (JUnit 5)
+> - The annotated method executes after each test method in the test class executes.
+> - This annotation can be used when you wish to have to release used resources or test data after each test case runs.
+- @AfterClass (JUnit 4) @AfterAll (JUnit 5)
+> - The annotated method executes after all the test methods in a test class execute.
+> - This annotation can be used when you wish to release the used resources or test data at the class level.
+> - As this method is annotated with @AfterClass/@AfterAll and is executed only once for a test class and the copy of the method gets shared across the class, the method must be stated static.
+- @Ignore
+> Temporarily disable the execution of a specific test.
+- @Test (expected = Exception.class)
+> Test the given exception, if not the test will fail.
+- @Test(timeout=500)
+> Test taking longer than 500 milliseconds, if not the test will fail.
 ### iv. Common Assertions
+| No  | Testing Annotation  | Description                                                           |
+|-----|---------------------|-----------------------------------------------------------------------|
+| 1.  | assertEquals        | Assert that the expected and the actual values are equal              |
+| 2.  | assertArrayEquals   | Assert that two arrays are equals                                     |
+| 3.  | assertNotNull       |  Test if an object is not null                                        |
+| 4.  | assertNull          |  Test if an object is null                                            |
+| 5.  | assertTrue          | Assert that condition is true                                         |
+| 6.  | assertFalse         | Assert that condition is false                                        |
+| 7.  | assertSame          | Assert that items refer to the same object                                |
+| 8.  | assertNotSame       | Assert that items do not refer to the same object                         |
+| 9.  | assertThrows        | A way to assert if an executable throws the specified exception type  |
+| 10. | fail                | Fails a test with the given message.                                  |
 ### v. Parameterized Test
+- Dependency
+```xml
+<dependency>
+    <groupId>pl.pragmatists</groupId>
+    <artifactId>JUnitParams</artifactId>
+    <version>1.0.5</version>
+    <scope>test</scope>
+</dependency>
+```
+- Using parameterized test for the following example
+```java
+public class Calculator {
+    public int sum(int first, int second) {
+        return first + second;
+    }
+}
+```
 ### vi. Test non-public fields, non-public methods, and inject dependency
 # Table of contents
 1. [Software Testing](#1-software-testing)
