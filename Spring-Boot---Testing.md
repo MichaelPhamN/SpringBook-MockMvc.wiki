@@ -21,7 +21,12 @@
 </dependency>
 ```
 ### iii. Common JUnit Annotations
-
+- @Test
+> Denotes a method as a test method.
+- @BeforeClass (JUnit 4) vs @BeforeAll (JUnit 5)
+> - The annotated method executes before all the test methods in a test class are executed.
+> - This annotation can be used when you wish to set up resources or test data at the class level.
+> - As this method is annotated with @BeforeClass/@BeforeAll is executed only once for a test class and the copy of the method gets shared across the class, and the method must be stated static.
 ### iv. Common Assertions
 ### v. Parameterized Test
 ### vi. Test non-public fields, non-public methods, and inject dependency
